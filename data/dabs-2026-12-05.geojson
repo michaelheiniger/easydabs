@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "dabs_date": "2026-12-05",
+    "version": 1,
+    "generated_utc": "2026-12-04T14:43:00+00:00"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.845278,
+              47.052222
+            ],
+            [
+              7.845278,
+              47.08
+            ],
+            [
+              7.968056,
+              47.138333
+            ],
+            [
+              8.006389,
+              47.099444
+            ],
+            [
+              8.006389,
+              47.052222
+            ],
+            [
+              7.845278,
+              47.052222
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "W3250/26",
+        "notam": "W3250/26",
+        "on_chart": true,
+        "valid_from_utc": "2026-12-05T07:00:00+00:00",
+        "valid_to_utc": "2026-12-05T20:00:00+00:00",
+        "lower": {
+          "raw": "GND",
+          "meters": 0,
+          "feet": 0,
+          "flight_level": null,
+          "gnd": true
+        },
+        "upper": {
+          "raw": "2300m / 7600ft",
+          "meters": 2300,
+          "feet": 7600,
+          "flight_level": null,
+          "gnd": false
+        },
+        "center": {
+          "lat": 47.0825,
+          "lon": 7.925833
+        },
+        "radius_m": 7038,
+        "radius_candidates_m": {
+          "table_km": 7000,
+          "text_0_nm": 7038
+        },
+        "geometry_source": "polygon",
+        "text": "TEMPO R-AREA ERISWIL ESTABLISHED DUE TO HELIKITE WITH GROUND CABLE AND UNMANNED ACFT FLT, WI AREA: 470308N0075043E 470448N0075043E 470818N0075805E 470558N0080023E 470308N0080023E 470308N0075043E (470457N0075533E RADIUS 3.8NM). ENTRY PROHIBITED WHEN ACT EXC ACFT INVOLVED IN TEST MISSIONS AND HEL EMERG MEDICAL SER (HEMS). HEMS CTC +41 79 826 94 68."
+      }
+    }
+  ]
+}
