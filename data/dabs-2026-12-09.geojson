@@ -2,8 +2,8 @@
   "type": "FeatureCollection",
   "properties": {
     "dabs_date": "2026-12-09",
-    "version": 1,
-    "generated_utc": "2026-12-08T14:34:00+00:00"
+    "version": 3,
+    "generated_utc": "2026-12-09T11:45:00+00:00"
   },
   "features": [
     {
@@ -47,8 +47,8 @@
         "id": "LSD12",
         "notam": "W0319/26",
         "on_chart": true,
-        "valid_from_utc": "2026-12-09T07:00:00+00:00",
-        "valid_to_utc": "2026-12-09T11:00:00+00:00",
+        "valid_from_utc": "2026-12-09T12:00:00+00:00",
+        "valid_to_utc": "2026-12-09T21:00:00+00:00",
         "lower": {
           "raw": "GND",
           "meters": 0,
@@ -72,7 +72,7 @@
           "table_km": 3600
         },
         "geometry_source": "airspace",
-        "text": "D-AREA LSD12 SIHLTAL ACT. 1200 - 2100"
+        "text": "D-AREA LSD12 SIHLTAL ACT."
       }
     },
     {
@@ -223,7 +223,7 @@
       },
       "properties": {
         "id": "LSR16",
-        "notam": "W2645/26",
+        "notam": "W3289/26",
         "on_chart": true,
         "valid_from_utc": "2026-12-09T07:00:00+00:00",
         "valid_to_utc": "2026-12-09T21:00:00+00:00",
@@ -296,7 +296,7 @@
       },
       "properties": {
         "id": "LSR17",
-        "notam": "W2643/26",
+        "notam": "W3291/26",
         "on_chart": true,
         "valid_from_utc": "2026-12-09T07:00:00+00:00",
         "valid_to_utc": "2026-12-09T21:00:00+00:00",
@@ -373,10 +373,10 @@
       },
       "properties": {
         "id": "LSR39B",
-        "notam": "W3278/26",
+        "notam": "W3295/26",
         "on_chart": true,
-        "valid_from_utc": "2026-12-09T08:00:00+00:00",
-        "valid_to_utc": "2026-12-09T10:00:00+00:00",
+        "valid_from_utc": "2026-12-09T13:00:00+00:00",
+        "valid_to_utc": "2026-12-09T15:00:00+00:00",
         "lower": {
           "raw": "2750m / 9000ft",
           "meters": 2750,
@@ -400,7 +400,7 @@
           "table_km": 10100
         },
         "geometry_source": "airspace",
-        "text": "R-AREA LSR39B BRISEN ACT. LOWER LIMIT 9000FT AMSL OR 2000FT GND WHICHEVER IS 1300 - 1500                                                                                    HIGHER."
+        "text": "R-AREA LSR39B BRISEN ACT. LOWER LIMIT 9000FT AMSL OR 2000FT GND WHICHEVER IS HIGHER."
       }
     },
     {
@@ -462,10 +462,10 @@
       },
       "properties": {
         "id": "LSR39C",
-        "notam": "W3279/26",
+        "notam": "W3293/26",
         "on_chart": true,
-        "valid_from_utc": "2026-12-09T08:00:00+00:00",
-        "valid_to_utc": "2026-12-09T10:00:00+00:00",
+        "valid_from_utc": "2026-12-09T13:00:00+00:00",
+        "valid_to_utc": "2026-12-09T15:00:00+00:00",
         "lower": {
           "raw": "2750m / 9000ft",
           "meters": 2750,
@@ -489,7 +489,7 @@
           "table_km": 14200
         },
         "geometry_source": "airspace",
-        "text": "R-AREA LSR39C STOOS ACT. LOWER LIMIT 9000FT AMSL OR 2000FT GND WHICHEVER IS 1300 - 1500                                                                                    HIGHER."
+        "text": "R-AREA LSR39C STOOS ACT. LOWER LIMIT 9000FT AMSL OR 2000FT GND WHICHEVER IS HIGHER."
       }
     }
   ]
