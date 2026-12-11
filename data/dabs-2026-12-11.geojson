@@ -1,0 +1,79 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "dabs_date": "2026-12-11",
+    "version": 2,
+    "generated_utc": "2026-12-11T07:45:00+00:00"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              8.85722222222222,
+              46.9986111111111
+            ],
+            [
+              8.83777777777778,
+              46.9986111111111
+            ],
+            [
+              8.83777777777778,
+              47.0541666666667
+            ],
+            [
+              8.85166666666667,
+              47.0569444444444
+            ],
+            [
+              8.87666666666667,
+              47.0569444444444
+            ],
+            [
+              8.88777777777778,
+              47.0486111111111
+            ],
+            [
+              8.85722222222222,
+              46.9986111111111
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "LSD12",
+        "notam": "W0319/26",
+        "on_chart": true,
+        "valid_from_utc": "2026-12-11T07:00:00+00:00",
+        "valid_to_utc": "2026-12-11T11:00:00+00:00",
+        "lower": {
+          "raw": "GND",
+          "meters": 0,
+          "feet": 0,
+          "flight_level": null,
+          "gnd": true
+        },
+        "upper": {
+          "raw": "3000m / 9850ft",
+          "meters": 3000,
+          "feet": 9850,
+          "flight_level": null,
+          "gnd": false
+        },
+        "center": {
+          "lat": 47.027778,
+          "lon": 8.857222
+        },
+        "radius_m": 3600,
+        "radius_candidates_m": {
+          "table_km": 3600
+        },
+        "geometry_source": "airspace",
+        "text": "D-AREA LSD12 SIHLTAL ACT. 1200 - 1700"
+      }
+    }
+  ]
+}
