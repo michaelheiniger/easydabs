@@ -2,95 +2,10 @@
   "type": "FeatureCollection",
   "properties": {
     "dabs_date": "2026-12-14",
-    "version": 1,
-    "generated_utc": "2026-12-13T14:31:00+00:00"
+    "version": 4,
+    "generated_utc": "2026-12-14T14:45:00+00:00"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              9.11972222222222,
-              46.5261111111111
-            ],
-            [
-              9.17722222222222,
-              46.5216666666667
-            ],
-            [
-              9.18027777777778,
-              46.5077777777778
-            ],
-            [
-              9.16833333333333,
-              46.4944444444444
-            ],
-            [
-              9.18111111111111,
-              46.4727777777778
-            ],
-            [
-              9.16805555555556,
-              46.4625
-            ],
-            [
-              9.13611111111111,
-              46.465
-            ],
-            [
-              9.11111111111111,
-              46.4788888888889
-            ],
-            [
-              9.08583333333333,
-              46.4744444444444
-            ],
-            [
-              9.07083333333333,
-              46.4805555555556
-            ],
-            [
-              9.11972222222222,
-              46.5261111111111
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "id": "LSR9",
-        "notam": "W3308/26",
-        "on_chart": true,
-        "valid_from_utc": "2026-12-14T12:00:00+00:00",
-        "valid_to_utc": "2026-12-14T16:30:00+00:00",
-        "lower": {
-          "raw": "GND",
-          "meters": 0,
-          "feet": 0,
-          "flight_level": null,
-          "gnd": true
-        },
-        "upper": {
-          "raw": "6250m / 20500ft",
-          "meters": 6250,
-          "feet": 20500,
-          "flight_level": null,
-          "gnd": false
-        },
-        "center": {
-          "lat": 46.495278,
-          "lon": 9.128611
-        },
-        "radius_m": 4800,
-        "radius_candidates_m": {
-          "table_km": 4800
-        },
-        "geometry_source": "airspace",
-        "text": "R-AREA LSR9 HINTERRHEIN ACT DUE TO FRNG."
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -140,8 +55,8 @@
         "id": "LSR39B",
         "notam": "W3309/26",
         "on_chart": true,
-        "valid_from_utc": "2026-12-14T08:00:00+00:00",
-        "valid_to_utc": "2026-12-14T10:00:00+00:00",
+        "valid_from_utc": "2026-12-14T13:00:00+00:00",
+        "valid_to_utc": "2026-12-14T15:00:00+00:00",
         "lower": {
           "raw": "2750m / 9000ft",
           "meters": 2750,
@@ -165,7 +80,7 @@
           "table_km": 10100
         },
         "geometry_source": "airspace",
-        "text": "R-AREA LSR39B BRISEN ACT. LOWER LIMIT 9000FT AMSL OR 2000FT GND WHICHEVER IS 1300 - 1500                                                                                    HIGHER."
+        "text": "R-AREA LSR39B BRISEN ACT. LOWER LIMIT 9000FT AMSL OR 2000FT GND WHICHEVER IS HIGHER."
       }
     },
     {
@@ -229,8 +144,8 @@
         "id": "LSR39C",
         "notam": "W3310/26",
         "on_chart": true,
-        "valid_from_utc": "2026-12-14T08:00:00+00:00",
-        "valid_to_utc": "2026-12-14T10:00:00+00:00",
+        "valid_from_utc": "2026-12-14T13:00:00+00:00",
+        "valid_to_utc": "2026-12-14T15:00:00+00:00",
         "lower": {
           "raw": "2750m / 9000ft",
           "meters": 2750,
@@ -254,7 +169,7 @@
           "table_km": 14200
         },
         "geometry_source": "airspace",
-        "text": "R-AREA LSR39C STOOS ACT. LOWER LIMIT 9000FT AMSL OR 2000FT GND WHICHEVER IS 1300 - 1500                                                                                    HIGHER."
+        "text": "R-AREA LSR39C STOOS ACT. LOWER LIMIT 9000FT AMSL OR 2000FT GND WHICHEVER IS HIGHER."
       }
     },
     {
