@@ -2,8 +2,8 @@
   "type": "FeatureCollection",
   "properties": {
     "dabs_date": "2026-12-22",
-    "version": 2,
-    "generated_utc": "2026-12-22T07:45:00+00:00"
+    "version": 4,
+    "generated_utc": "2026-12-22T14:45:00+00:00"
   },
   "features": [
     {
@@ -47,8 +47,8 @@
         "id": "LSD12",
         "notam": "W0319/26",
         "on_chart": true,
-        "valid_from_utc": "2026-12-22T07:00:00+00:00",
-        "valid_to_utc": "2026-12-22T11:00:00+00:00",
+        "valid_from_utc": "2026-12-22T12:00:00+00:00",
+        "valid_to_utc": "2026-12-22T21:00:00+00:00",
         "lower": {
           "raw": "GND",
           "meters": 0,
@@ -72,7 +72,7 @@
           "table_km": 3600
         },
         "geometry_source": "airspace",
-        "text": "D-AREA LSD12 SIHLTAL ACT. 1200 - 2100"
+        "text": "D-AREA LSD12 SIHLTAL ACT."
       }
     },
     {
