@@ -2,8 +2,8 @@
   "type": "FeatureCollection",
   "properties": {
     "dabs_date": "2026-12-28",
-    "version": 1,
-    "generated_utc": "2026-12-27T13:44:00+00:00"
+    "version": 2,
+    "generated_utc": "2026-12-28T07:45:00+00:00"
   },
   "features": [
     {
